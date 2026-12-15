@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.okla_ops.twa",
+      "sha256_cert_fingerprints": [
+        "80:44:37:4D:F7:87:98:E9:32:45:37:43:FA:53:5A:88:D8:88:61:F5:62:58:03:64:D6:EE:4E:5C:90:78:A1:59"
+      ]
+    }
+  }
+]
