@@ -1,0 +1,5 @@
+theme: jekyll-theme-primer
+
+# 让 .well-known/ 参与发布（TWA / Digital Asset Links 需要）
+include:
+  - .well-known
